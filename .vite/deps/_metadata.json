@@ -1,0 +1,15 @@
+{
+  "hash": "d817899c",
+  "configHash": "8482b800",
+  "lockfileHash": "93c4d4d5",
+  "browserHash": "a9d55174",
+  "optimized": {
+    "earcut": {
+      "src": "../../node_modules/earcut/src/earcut.js",
+      "file": "earcut.js",
+      "fileHash": "0aa03f52",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
